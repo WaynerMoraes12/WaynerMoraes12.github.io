@@ -24,6 +24,18 @@
       "imagem": "assets/sites/maw.webp"
     },
     {
+      "nome": "Spin TT",
+      "url": "https://spintt.net.br/",
+      "descricao": "Site e sistema da Spin TT, academia de tênis de mesa em Araras: aulas, day use, torneios e ranking da temporada, com áreas do atleta e do técnico e app instalável no celular.",
+      "tecnologias": [
+        "Python",
+        "Flask",
+        "MySQL",
+        "JavaScript"
+      ],
+      "imagem": "assets/sites/spintt.webp"
+    },
+    {
       "nome": "Preço Garimpado",
       "url": "https://precogarimpado.netlify.app/",
       "descricao": "Curadoria de ofertas de lojas confiáveis, com busca por produto, marca ou loja, categorias e guias de compra comparativos.",
